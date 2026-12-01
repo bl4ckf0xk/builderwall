@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@aws-amplifygen3/auth-js": "^1.0.0",
+    "@aws-amplifygen3/backend-client-js": "^1.0.0",
+    "@aws-amplifygen3/db-js": "^1.0.0",
+    "@aws-amplifygen3/postgrest-js": "^1.0.0",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0"
